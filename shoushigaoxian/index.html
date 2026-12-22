@@ -1,0 +1,1022 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兽世高限hp多人_兽世高限hp多人联机玩法_兽人群像生存攻略</title>
+<meta name="description" content="兽世高限hp多人专题站，解析兽世高限hp多人联机队形、高血量兽族定位、资源分配与团本打法，提供兽世高限hp多人阵容搭配与实战技巧。">
+<meta name="keywords" content="兽世高限hp多人,兽世高限hp多人联机,兽人群像生存">
+<meta name="author" content="兽世高限hp多人">
+<meta property="og:title" content="兽世高限hp多人｜兽世高限hp多人联机玩法与兽人群像生存指南">
+<meta property="og:description" content="兽世高限hp多人联机队形、高血量兽族定位、资源分配与团本打法全解析。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4c49;
+  --brand-light:#e6f4f2;
+  --accent:#c8722f;
+  --accent-soft:#f8e7d6;
+  --ink:#1d2b2b;
+  --ink-soft:#4b5c5c;
+  --line:#d6e2e1;
+  --bg:#f5faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,76,73,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .82rem;border-radius:9px;font-size:.95rem;font-weight:600;color:var(--ink-soft);
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.2rem);
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(200,114,47,.18),transparent 60%),
+    radial-gradient(760px 420px at 4% 8%,rgba(47,111,106,.22),transparent 62%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#8a4a14;
+  border-radius:999px;padding:.28rem .9rem;font-size:.82rem;font-weight:700;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:-.01em;color:var(--brand-dark);
+}
+.hero p{color:var(--ink-soft);font-size:clamp(.98rem,1.5vw,1.08rem);margin:0 0 1.5rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.78rem 1.5rem;border-radius:999px;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,106,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--ink-soft)}
+.hero-figure{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);background:var(--card);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(transparent,rgba(20,40,39,.82));
+  color:#eef7f6;font-size:.86rem;
+}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem;
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+.alt{background:#ffffff;border-block:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bdd6d3}
+.card h3{margin:.1rem 0 .55rem;font-size:1.06rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.card .tagline{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--accent);
+  background:var(--accent-soft);border-radius:999px;padding:.16rem .62rem;margin-bottom:.7rem;
+}
+.card-thumb{border-radius:10px;overflow:hidden;margin:-1.3rem -1.3rem 1rem;border-bottom:1px solid var(--line)}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap;
+}
+.search-box input{
+  font:inherit;padding:.48rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);min-width:200px;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,111,106,.18)}
+.empty-note{
+  padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);text-align:center;background:var(--card);
+}
+
+/* Lineup table */
+.table-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f2f9f8}
+td strong{color:var(--brand-dark)}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.22rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem;color:var(--brand-dark)}
+.timeline p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-dark);
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .icon{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand-light);
+  display:grid;place-items:center;font-size:1rem;transition:transform .22s ease,background .22s ease;color:var(--brand-dark);
+}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-a.open{display:block}
+
+/* Interaction row */
+.interact{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;font:inherit;font-size:.9rem;font-weight:600;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.5rem 1.05rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .18s ease;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.act-btn.liked{background:#fdecec;border-color:#e8a3a3;color:#b23a3a}
+.act-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* Quote / highlight */
+.quote{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf6f4;border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem);position:relative;overflow:hidden;
+}
+.quote::after{
+  content:"❝";position:absolute;right:1rem;bottom:-1.4rem;font-size:7rem;color:rgba(255,255,255,.12);line-height:1;
+}
+.quote p{margin:0 0 .9rem;font-size:clamp(1rem,1.8vw,1.18rem)}
+.quote cite{font-style:normal;font-size:.88rem;opacity:.85}
+
+/* Newsletter / CTA */
+.cta-panel{
+  background:var(--accent-soft);border:1px solid #eccdb0;border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.cta-panel h2{margin:0 0 .5rem;color:#8a4a14;font-size:clamp(1.2rem,2.2vw,1.55rem)}
+.cta-panel p{margin:0;color:#6c4318}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;font:inherit;padding:.72rem 1rem;border-radius:999px;border:1px solid #e0bd9d;background:#fff;color:var(--ink);
+}
+.cta-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(200,114,47,.2)}
+.form-msg{width:100%;font-size:.86rem;color:#8a4a14;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:var(--brand-dark);color:#cfe6e3;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{margin:0 0 .8rem;font-size:.9rem;color:#b9d6d3}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#d7ecea;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a9c6c3;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .28s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,35,34,.55);display:none;place-items:center;padding:1rem;z-index:90;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:var(--card);border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .7rem;color:var(--brand-dark)}
+.modal p{color:var(--ink-soft);font-size:.94rem}
+.modal-close{
+  margin-top:1.1rem;background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:.62rem 1.4rem;font:inherit;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .cta-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 4%;
+    box-shadow:0 12px 26px rgba(31,76,73,.14);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0}
+  .main-nav a{padding:.7rem .5rem;border-bottom:1px solid var(--line)}
+  .main-nav li:last-child a{border-bottom:none}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1 1 auto;min-width:0}
+  .header-inner{position:relative}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.05rem}
+  .logo-mark{width:32px;height:32px;font-size:.95rem}
+  .btn{padding:.68rem 1.2rem;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="兽世高限hp多人 首页">
+      <span class="logo-mark" aria-hidden="true">兽</span>
+      <span>兽世高限hp多人</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" aria-current="true">玩法定位</a></li>
+        <li><a href="#roles">高血量兽族</a></li>
+        <li><a href="#lineup">联机队形</a></li>
+        <li><a href="#strategy">团本打法</a></li>
+        <li><a href="#resource">资源分配</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">群像生存 · 联机协作专区</span>
+        <h1>兽世高限hp多人：以高血量兽族为核心的联机生存玩法</h1>
+        <p>兽世高限hp多人把生存压力交给一支多人队伍来分担。高血量兽族站在前排承受撕咬与冲撞，输出与治疗在后排完成补位，资源分配、站位轮换与技能节奏共同决定一次狩猎能不能活着带回家。本页整理兽世高限hp多人联机的队形思路、兽族定位与实战细节，帮助新入场的玩家在第一次集结前就看清整支队伍该怎么跑起来。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lineup">查看联机队形表</a>
+          <a class="btn btn-ghost" href="#faq">常见问题解答</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6+</b><span>常规联机人数配置</span></div>
+          <div class="stat"><b>4</b><span>高血量兽族定位层级</span></div>
+          <div class="stat"><b>18</b><span>团本阶段节奏要点</span></div>
+          <div class="stat"><b>2026</b><span>赛季内容同步更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="兽世高限hp多人联机队伍在雾林中推进，前排高血量兽族领队，后排远程成员跟进">
+        <figcaption>兽世高限hp多人联机实战：前排高血量兽族开路，后排成员保持两身位间距跟进。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>兽世高限hp多人到底是什么玩法</h2>
+        <p>它把“高血量上限”当作整支队伍的第一资源，多人协作的意义就体现在谁能扛、谁该让、谁负责在正确的时间点补上最后一段血线。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">定位</span>
+          <h3>高血线优先的生存逻辑</h3>
+          <p>与追求爆发输出的大多数队伍不同，兽世高限hp多人的胜利条件更偏向“整队不崩”。高血量兽族负责吃下所有可预判的伤害，队伍的血线越平稳，翻车概率越低。四人到六人的规模最容易把血线责任分摊清楚。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">协作</span>
+          <h3>多人分工而非多人堆战力</h3>
+          <p>兽世高限hp多人联机的难点不在装备数值，而在信息同步。谁先开怪、谁留嘲讽、谁在第三阶段交出减伤、谁负责把濒死队友拉回安全区，这些决定写在战前约定里，也要在语音里反复确认。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">节奏</span>
+          <h3>从清场到首领战的过渡</h3>
+          <p>野外清场阶段节奏宽松，玩家可以边走边补状态；进入首领战场后节奏骤然收紧，高血量兽族的技能循环必须与治疗读条咬合，任何一次空档都会直接反映到全队的血线曲线上。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">误区</span>
+          <h3>血量上限不等于安全</h3>
+          <p>把血量堆到极高而忽略减伤覆盖，是兽世高限hp多人中最常见的误区。血量只决定容错空间，真正让队伍活下来的是减伤、抬血与位移三者的时间差控制，三者缺一，堆再高的血量也守不住。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">成长</span>
+          <h3>新队伍的前三场练习</h3>
+          <p>建议新组建的兽世高限hp多人小队先用低难度区域跑完三场完整流程，重点不是通关速度，而是确认谁的嘲讽最稳定、谁的治疗最不容易被打断、谁的走位最容易被地形卡住。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">观感</span>
+          <h3>群像感从哪里来</h3>
+          <p>兽世高限hp多人的群像感来自成员的差异化分工：重甲高血量兽族、敏捷型穿插者、远程压制者、治疗与增益位各占一席，每个人都能在战斗记录里找到属于自己的那一段高光。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section class="alt" id="roles">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>高血量兽族的四类定位拆解</h2>
+        <p>同一套兽世高限hp多人体系里，高血量兽族并非只有一种用法。按承伤方式区分，可以拆成四个互补层级。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="高血量兽族重甲担当在兽世高限hp多人团本中举盾承受正面冲击">
+          </div>
+          <span class="tagline">主承伤</span>
+          <h3>重甲壁障型</h3>
+          <p>血量上限与物理减伤双高的兽族，是兽世高限hp多人队伍的第一道闸门。它们的核心任务不是输出，而是把首领的每一次正面冲击稳定吸收，保证后排有足够时间完成读条。装备优先级建议为生命上限 → 物理减伤 → 韧性。</p>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=70" alt="兽世高限hp多人中的灵巧型兽族在侧翼穿插，分散首领仇恨">
+          </div>
+          <span class="tagline">副承伤</span>
+          <h3>灵巧穿插型</h3>
+          <p>血量中等但闪避与位移出色的兽族，负责在主坦技能冷却的空档接住仇恨。它们的存在让兽世高限hp多人队伍不必把所有压力压在一名成员身上，也让治疗可以更从容地分配抬血目标。</p>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="兽世高限hp多人远程压制位在山脊上为队伍提供持续输出">
+          </div>
+          <span class="tagline">输出</span>
+          <h3>远程压制型</h3>
+          <p>远程压制成员在兽世高限hp多人里承担缩短战斗时长的职责。它们的血量不占优势，因此站位通常固定在高血量兽族后方两身位，避免被范围技能蹭到，同时在仇恨转移时优先停手等待重新建立嘲讽。</p>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441716844725-09cedc13a4e7?auto=format&fit=crop&w=800&q=70" alt="兽世高限hp多人治疗与增益位成员在营火旁为队友恢复状态">
+          </div>
+          <span class="tagline">治疗</span>
+          <h3>抬血与增益型</h3>
+          <p>治疗位的读条节奏决定了整支队伍能扛多久。在兽世高限hp多人中，治疗不需要追求单次抬血量，而应保持稳定的持续恢复覆盖，并把减伤类增益留给血量最高的那个兽族，使承伤能力被进一步放大。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lineup -->
+  <section id="lineup">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>兽世高限hp多人联机队形与筛选</h2>
+        <p>按队伍规模与难度筛选适配的联机配置。点击标签切换，或在搜索框中输入关键词直接过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="队形筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="野外" aria-pressed="false">野外清场</button>
+        <button class="chip" data-filter="副本" aria-pressed="false">中型副本</button>
+        <button class="chip" data-filter="团本" aria-pressed="false">高难团本</button>
+        <button class="chip" data-filter="生存" aria-pressed="false">长线生存</button>
+        <div class="search-box">
+          <label class="skip" for="lineupSearch">搜索队形</label>
+          <input id="lineupSearch" type="search" placeholder="搜索兽族、人数或场景…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="lineupGrid">
+        <article class="card" data-cat="野外" data-key="四人 轻装 野外清场 壁障">
+          <span class="tagline">野外清场</span>
+          <h3>四人轻装推进队</h3>
+          <p>一名重甲壁障型兽族领队，一名灵巧穿插型负责侧翼，两名远程压制型跟随。适合资源采集与日常狩猎，血线压力小，节奏宽松，是最容易上手的兽世高限hp多人配置。</p>
+        </article>
+        <article class="card" data-cat="副本" data-key="六人 均衡 中型副本 治疗 增益">
+          <span class="tagline">中型副本</span>
+          <h3>六人均衡副本队</h3>
+          <p>双承伤加双输出加单治疗加单增益，形成完整的兽世高限hp多人闭环。治疗位专注维持高血量兽族的恢复覆盖，增益位负责在首领阶段前统一刷新状态。</p>
+        </article>
+        <article class="card" data-cat="团本" data-key="六人 高难团本 减伤 节奏 沉默">
+          <span class="tagline">高难团本</span>
+          <h3>六人减伤轮转队</h3>
+          <p>以减伤技能轮转为第一优先级，高血量兽族三人轮流吃下首领的强化阶段。两名输出需在仇恨稳定后集中爆发，治疗则在每一次强化前完成预备抬血。</p>
+        </article>
+        <article class="card" data-cat="生存" data-key="三人 长线生存 资源 补给 露营">
+          <span class="tagline">长线生存</span>
+          <h3>三人长线生存队</h3>
+          <p>人数精简但补给要求高，适合跨区域漫游。高血量兽族兼任采集与护卫，输出位负责探路，治疗位管理营地药品与状态恢复，是兽世高限hp多人里最考验耐心的配置。</p>
+        </article>
+        <article class="card" data-cat="团本" data-key="五人 高难团本 双坦 爆发 嘲讽">
+          <span class="tagline">高难团本</span>
+          <h3>五人双坦强攻队</h3>
+          <p>双承伤互换仇恨，让首领的嘲讽抗性始终无法累积到危险值。三名成员全部承担输出职责，治疗压力较大，需要每一位输出位都清楚自己的避伤路线。</p>
+        </article>
+        <article class="card" data-cat="副本" data-key="四人 中型副本 速通 爆发 节奏">
+          <span class="tagline">中型副本</span>
+          <h3>四人速通节奏队</h3>
+          <p>压缩治疗位换取更高输出，用血量上限作为主要容错手段。适合已经熟练掌握机制的老队伍，一旦减伤衔接出现空档，血线会迅速下滑，对纪律要求很高。</p>
+        </article>
+        <article class="card" data-cat="生存" data-key="六人 长线生存 轮班 营地 休息">
+          <span class="tagline">长线生存</span>
+          <h3>六人轮班扎营队</h3>
+          <p>分两班轮换值守，保证多日行程中队伍始终有人清醒。高血量兽族负责夜间的警戒，其余成员轮休恢复，这一配置让兽世高限hp多人的长线节奏变得可控。</p>
+        </article>
+        <article class="card" data-cat="野外" data-key="三人 野外清场 轻量 快速 采集">
+          <span class="tagline">野外清场</span>
+          <h3>三人极简狩猎组</h3>
+          <p>一承伤两输出的极简组合，放弃治疗位换取效率。要求承伤者具备自愈能力，且队伍会主动绕开高密度区域，适合日常资源循环与低强度探索。</p>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的队形，试试更换筛选标签或搜索词。</p>
+    </div>
+  </section>
+
+  <!-- Strategy -->
+  <section class="alt" id="strategy">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>团本阶段节奏与关键决策</h2>
+        <p>把一场完整的兽世高限hp多人首领战拆成六个节点，每个节点只关注一件事。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>开场：确认仇恨基线</h3>
+          <p>进本前用三十秒确认主承伤与副承伤的出手顺序，避免首轮伤害被两名兽族同时抢走。高血量兽族的第一技能应为嘲讽类，其余成员在仇恨稳定后再开始输出。</p>
+        </li>
+        <li>
+          <h3>前段：建立恢复覆盖</h3>
+          <p>治疗位在这一阶段不做大额抬血，只维持持续恢复效果。目标是让高血量兽族的血线缓慢下降而非波动，为后续的强化阶段留下充足余量。</p>
+        </li>
+        <li>
+          <h3>中段：减伤轮转启动</h3>
+          <p>首领进入强化状态后，两名承伤兽族按约定顺序交出减伤，覆盖时间必须重叠零点五秒以上，避免出现完全没有减伤的空档。输出位在此期间保持稳定输出，不做无意义的爆发。</p>
+        </li>
+        <li>
+          <h3>转折：处理范围技能</h3>
+          <p>范围技能出现前，远程压制成员应主动退至安全线外，高血量兽族则提前移动到技能边缘以内，用身体挡住击退效果，防止后排被推入危险地形。</p>
+        </li>
+        <li>
+          <h3>收尾：集中爆发窗口</h3>
+          <p>首领血量进入末段后出现短暂的停顿窗口，此时所有输出位交出爆发技能，治疗位改为单目标快速抬血，整支队伍的目标是把战斗时长压缩到一轮之内结束。</p>
+        </li>
+        <li>
+          <h3>结束：复盘血线曲线</h3>
+          <p>战斗结束后回看血线曲线，找出下降最陡峭的那一段。兽世高限hp多人的进步往往来自对一次断崖式掉血的定位，而不是简单地更换更强的装备。</p>
+        </li>
+      </ol>
+
+      <div class="quote" style="margin-top:1.8rem">
+        <p>“兽世高限hp多人里最被低估的能力，是承伤者愿意慢半拍。多等半秒确认仇恨，整场战斗就少一次全队抬血。”</p>
+        <cite>—— 联机组队长期观察总结</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resource -->
+  <section id="resource">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>资源分配与装备权重速查</h2>
+        <p>不同定位在兽世高限hp多人体系里的资源优先级差异明显，下表可作为组队前的沟通依据。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption class="skip">兽世高限hp多人各定位资源分配表</caption>
+          <thead>
+            <tr>
+              <th scope="col">定位</th>
+              <th scope="col">第一优先</th>
+              <th scope="col">第二优先</th>
+              <th scope="col">消耗品建议</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>重甲壁障型</strong></td>
+              <td>生命上限</td>
+              <td>物理减伤</td>
+              <td>高浓度恢复药剂、硬化护符</td>
+            </tr>
+            <tr>
+              <td><strong>灵巧穿插型</strong></td>
+              <td>闪避与位移</td>
+              <td>韧性</td>
+              <td>位移卷轴、解控药剂</td>
+            </tr>
+            <tr>
+              <td><strong>远程压制型</strong></td>
+              <td>暴击与穿透</td>
+              <td>攻击速度</td>
+              <td>专注药水、备用箭矢</td>
+            </tr>
+            <tr>
+              <td><strong>抬血增益型</strong></td>
+              <td>技能冷却缩减</td>
+              <td>持续恢复强度</td>
+              <td>回蓝药剂、全体增益符</td>
+            </tr>
+            <tr>
+              <td><strong>全队共用</strong></td>
+              <td>复活与救援道具</td>
+              <td>营地补给</td>
+              <td>救援绳、营火燃料、篝火食粮</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem;color:var(--ink-soft);font-size:.94rem">资源分配上还有一条经验：队伍药品按“承伤者双份、治疗者常规、输出位自备”的原则准备，可以在长时间团本中显著降低中途回撤的次数，也能让兽世高限hp多人的长线推进更加顺畅。</p>
+    </div>
+  </section>
+
+  <!-- News / Notes -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>兽世高限hp多人近期动态速览</h2>
+        <p>围绕联机协作与高血量兽族定位的观察与记录，供组队前参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">12月 · 机制</span>
+          <h3>强化阶段提示更清晰</h3>
+          <p>近期版本在首领强化前增加了更明确的视觉提示，兽世高限hp多人队伍据此可以更准确地预判减伤交出时机，减少了因提示误读造成的空档。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">12月 · 环境</span>
+          <h3>雾林区域视野调整</h3>
+          <p>雾林区域的能见度进行了微调，远程压制位的安全线需要重新标定。建议进入前先做一次空场试跑，确认高血量兽族的挡位与后排的站位距离。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">11月 · 装备</span>
+          <h3>韧性词条权重上调</h3>
+          <p>低血量成员的生存性得到提升，兽世高限hp多人队伍可以考虑在输出位身上补充少量韧性，用以应对范围技能带来的意外掉血。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">11月 · 组队</span>
+          <h3>六人副本队列优化</h3>
+          <p>六人队伍在排队时的匹配速度有所改善，使得均衡型兽世高限hp多人配置更容易在短时间内成型，新手队伍的成型周期因此缩短。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">10月 · 地形</span>
+          <h3>山脊窄道通行判定</h3>
+          <p>山脊窄道的碰撞体积调整后，灵巧穿插型的位移路线需要重新规划，建议将穿插方向固定在承伤者的正侧方，避免在窄道内被挤落。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">10月 · 协作</span>
+          <h3>语音标记功能普及</h3>
+          <p>队伍内的地面标记逐渐成为兽世高限hp多人战术沟通的默认方式，组队时提前约定标记含义，能明显减少战斗中重复喊话造成的延迟。</p>
+        </article>
+      </div>
+
+      <div class="interact" style="justify-content:flex-start">
+        <button class="act-btn" id="likeBtn" aria-pressed="false"><span aria-hidden="true">♥</span> <span id="likeText">喜欢</span> <span id="likeCount">128</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false"><span aria-hidden="true">★</span> <span id="saveText">收藏本页</span></button>
+        <button class="act-btn" id="copyBtn"><span aria-hidden="true">⧉</span> 复制链接</button>
+        <button class="act-btn" id="shareBtn"><span aria-hidden="true">⇪</span> 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>关于兽世高限hp多人组队、站位与资源分配的常见疑问整理。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">新手第一次参加兽世高限hp多人联机，应该选哪个位置？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">建议从重甲壁障型开始。这个位置的操作压力集中在嘲讽与走位，不要求复杂连招，且高血量提供的容错能让新手在犯错后仍有修正机会。熟悉整场节奏后再尝试灵巧穿插或治疗位。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">血量上限堆得越高越好吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">不是。血量上限决定容错空间，但承受伤害的关键在于减伤覆盖与恢复节奏。若减伤衔接出现空档，过高的血量只会让血线下降曲线更陡。合理做法是血量与减伤按比例平衡。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">队伍只有三个人还能打团本吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">不建议直接进入高难团本。三人配置更适合野外清场与长线生存，团本内的强化阶段通常需要至少两名能轮换减伤的承伤者，人数不足会导致减伤衔接无法完成。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">治疗位应该优先抬谁的血？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">优先保证主承伤兽族的血线不进入危险区，其次是被范围技能波及的远程成员。治疗顺序应以“谁一旦倒地会直接导致仇恨失控”为判断依据，而不是单纯看谁掉血最多。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">组队前需要准备哪些物资？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">承伤者准备双份恢复药剂与护符，治疗者准备回蓝与增益符，输出位自备弹药与专注药水；全队另需携带救援绳与营火燃料，用于意外减员后的现场恢复。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">战斗中减伤技能出现空档怎么办？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">立即由副承伤主动嘲讽并交出自身减伤，主承伤同时后撤半个身位避免被叠加伤害。治疗位在此期间切为单目标快速抬血，等主承伤减伤冷却结束后再换回原站位。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>加入兽世高限hp多人组队队列</h2>
+          <p>留下常用联络方式，第一时间获取队形更新、团本节奏调整与资源分配建议。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label class="skip" for="ctaEmail">联络方式</label>
+          <input id="ctaEmail" type="email" placeholder="输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">提交</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>兽世高限hp多人</h3>
+        <p>专注群像生存与联机协作的玩法解析站，围绕高血量兽族定位、队形搭配与团本节奏持续整理实战经验。</p>
+        <p>内容更新于 2026 年 12 月，覆盖野外清场、中型副本与高难团本三类场景。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">玩法定位解析</a></li>
+          <li><a href="#roles">高血量兽族分类</a></li>
+          <li><a href="#lineup">联机队形筛选</a></li>
+          <li><a href="#strategy">团本阶段节奏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>协作建议</h3>
+        <ul>
+          <li><a href="#resource">资源分配速查</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 兽世高限hp多人 · 联机生存玩法专题</span>
+      <span>本站内容面向群像生存与多人协作玩法整理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">已生成当前页面分享文案。把链接发送给队友，即可一起确认兽世高限hp多人的队形与减伤顺序。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "兽世高限hp多人",
+  "url": "https://example.com/",
+  "description": "兽世高限hp多人专题站，解析兽世高限hp多人联机队形、高血量兽族定位、资源分配与团本打法。",
+  "inLanguage": "zh-CN",
+  "keywords": ["兽世高限hp多人", "兽世高限hp多人联机", "兽人群像生存"],
+  "publisher": {
+    "@type": "Organization",
+    "name": "兽世高限hp多人组队观察"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "新手第一次参加兽世高限hp多人联机应该选哪个位置？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建议从重甲壁障型开始，操作压力集中在嘲讽与走位，高血量提供容错空间。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "血量上限堆得越高越好吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。血量决定容错空间，减伤覆盖与恢复节奏才是生存关键，应按比例平衡。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "队伍只有三个人还能打团本吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不建议进入高难团本。强化阶段通常需要至少两名可轮换减伤的承伤者。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮（滚动监听） */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var active = a.getAttribute('href') === '#' + en.target.id;
+            if(active){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 队形筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#lineupGrid .card'));
+  var searchInput = document.getElementById('lineupSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQuery = !q || key.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchCat && matchQuery;
+      card.hidden = !show;
+      if(show){ visible++; }
+    });
+    emptyNote.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeText = document.getElementById('likeText');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeText.textContent = liked ? '已喜欢' : '喜欢';
+    likeCount.textContent = liked ? 129 : 128;
+    showToast(liked ? '已标记喜欢，感谢支持' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saveText = document.getElementById('saveText');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveText.textContent = saved ? '已收藏' : '收藏本页';
+    showToast(saved ? '已收藏本页，方便下次查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText(window.location.href).then(function(){
+      showToast('链接已复制');
+    }).catch(function(){
+      showToast('复制失败，请手动复制地址栏链接');
+    });
+  });
+
+  /* 分享提示弹窗 */
+  var modal = document.getElementById('modal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    document.getElementById('modalTitle').textContent = title;
+    modalBody.textContent = body;
+    modal.classList.add('open');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+  }
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享提示', '已生成当前页面分享文案。把链接发送给队友，即可一起确认兽世高限hp多人的队形与减伤顺序。');
+  });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqBtns = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var answer = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(answer){ answer.classList.toggle('open', !expanded); }
+    });
+  });
+
+  /* 表单提交反馈 */
+  var ctaForm = document.getElementById('ctaForm');
+  var ctaEmail = document.getElementById('ctaEmail');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (ctaEmail.value || '').trim();
+    if(!val || val.indexOf('@') === -1 || val.indexOf('.') === -1){
+      formMsg.textContent = '请输入有效的邮箱地址后再提交。';
+      ctaEmail.focus();
+      return;
+    }
+    formMsg.textContent = '提交成功，后续组队信息将发送至 ' + val + '。';
+    ctaEmail.value = '';
+    showToast('提交成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
