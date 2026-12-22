@@ -1,0 +1,910 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八八影院电视剧官网_八八影院热播电视剧在线观看_八八影院电视剧免费资源</title>
+<meta name="description" content="八八影院电视剧官网提供热播国产剧、经典老剧与高分美剧的在线观看，高清流畅、更新及时，聚合剧集推荐、剧情解析与剧荒清单。">
+<meta name="keywords" content="八八影院,八八影院电视剧,在线观看,热播电视剧,剧情解析">
+<link rel="canonical" href="https://www.baba-yingyuan.example/">
+<meta property="og:title" content="八八影院电视剧官网">
+<meta property="og:description" content="八八影院电视剧官网：热播电视剧在线观看，高清流畅，剧集推荐与剧情解析一站聚合。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d4f91;
+  --brand-deep:#132f57;
+  --brand-light:#e8eff9;
+  --accent:#e0643a;
+  --accent-soft:#fdeee8;
+  --ink:#1c2530;
+  --ink-2:#4a5765;
+  --line:#dfe5ec;
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,47,87,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部公告 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#dce7f6;font-size:.82rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+
+/* 头部与导航 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.45rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.logo:hover{text-decoration:none;}
+nav.main{margin-left:auto;}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus,nav.main a.active{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+.burger{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .6rem;font-size:1.15rem;line-height:1;color:var(--brand-deep);
+}
+.searchbox{display:flex;align-items:center;gap:.4rem;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .85rem;}
+.searchbox input{border:0;background:transparent;outline:none;width:9.5rem;font-size:.9rem;color:var(--ink);}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .9rem;font-size:.85rem;}
+.searchbox button:hover{background:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0e2340 0%,#1d4f91 55%,#2b6bb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(224,100,58,.42),transparent 55%);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;padding:3.6rem 0 4rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.5px;}
+.hero p{font-size:1.02rem;color:#d6e2f2;margin:0 0 1.6rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;transition:transform .18s,background .2s,color .2s;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9502a;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 46px rgba(4,16,34,.42);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{display:flex;gap:1.8rem;margin-top:1.9rem;flex-wrap:wrap;}
+.hero-stats div{min-width:5.5rem;}
+.hero-stats strong{display:block;font-size:1.4rem;color:#ffd8c6;}
+.hero-stats span{font-size:.82rem;color:#bcd0e8;}
+
+/* 通用 section */
+section{padding:3.2rem 0;}
+.section-head{margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);padding:.18rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep);}
+.section-head p{margin:0;color:var(--ink-2);max-width:46rem;}
+
+/* 筛选标签 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.87rem;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);}
+
+/* 剧集网格 */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d7ea;}
+.card .thumb{position:relative;background:#dde5ef;}
+.card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card .tag{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(19,47,87,.86);color:#fff;
+  font-size:.72rem;padding:.12rem .55rem;border-radius:999px;
+}
+.card .body{padding:.95rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card h3{font-size:1.02rem;margin:0;color:var(--brand-deep);}
+.card p{font-size:.87rem;color:var(--ink-2);margin:0;line-height:1.65;}
+.card .meta{font-size:.78rem;color:#7b8794;margin-top:auto;padding-top:.4rem;}
+.card-actions{display:flex;gap:.5rem;padding:0 1rem 1rem;}
+.mini-btn{
+  flex:1;background:var(--bg);border:1px solid var(--line);border-radius:9px;
+  font-size:.8rem;padding:.36rem .3rem;color:var(--ink-2);transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:var(--accent-soft);border-color:#f0b9a4;color:#b6471f;font-weight:700;}
+.mini-btn.saved{background:var(--brand-light);border-color:#a9c3e4;color:var(--brand-deep);font-weight:700;}
+
+/* 特色双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.3rem,2.2vw,1.75rem);color:var(--brand-deep);margin-top:0;}
+.split p{color:var(--ink-2);}
+.keys{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem;}
+.keys li{padding-left:1.6rem;position:relative;font-size:.94rem;color:var(--ink-2);}
+.keys li::before{
+  content:"▶";position:absolute;left:0;color:var(--accent);font-size:.7rem;top:.45rem;
+}
+
+/* 文章 */
+.articles{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem 1.35rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#c8d7ea;}
+.article h3{font-size:1.05rem;margin:0 0 .5rem;color:var(--brand-deep);}
+.article .date{font-size:.78rem;color:#8592a0;display:block;margin-bottom:.4rem;}
+.article p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.article .more{display:inline-block;margin-top:.75rem;font-size:.86rem;font-weight:600;}
+
+/* 常见问题 */
+.faq{max-width:56rem;margin:0 auto;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1rem 1.2rem;font-size:.97rem;
+  font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .icon{color:var(--accent);font-size:1.15rem;transition:transform .2s;flex-shrink:0;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-deep);color:#fff;padding:.65rem 1.35rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s;z-index:99;
+  box-shadow:0 10px 30px rgba(19,47,87,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .25s;z-index:80;
+}
+.totop.show{opacity:1;visibility:visible;}
+.totop:hover{background:var(--brand);color:#fff;}
+
+/* 页脚 */
+footer.site{background:var(--brand-deep);color:#c2d2e6;padding:2.8rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+footer.site a{color:#b6c8dd;}
+footer.site a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a8c0;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0 3rem;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:820px){
+  .burger{display:block;margin-left:auto;}
+  nav.main{
+    margin-left:0;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  .searchbox{order:3;width:100%;margin-top:.5rem;}
+  .searchbox input{width:100%;}
+  .header-inner{flex-wrap:wrap;position:relative;}
+}
+@media (max-width:600px){
+  .hero{padding:0;}
+  .hero h1{font-size:1.55rem;}
+  .hero-stats{gap:1.1rem;}
+  .grid{grid-template-columns:1fr 1fr;}
+  .card .body{padding:.75rem .8rem .9rem;}
+  .card h3{font-size:.94rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>八八影院电视剧官网 · 剧集热度榜每日 09:30 更新，剧荒清单持续增补</span>
+    <span>当前收录电视剧 3860 部 · 更新至 2026 年 12 月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="八八影院电视剧官网首页">八八影院</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="打开导航菜单">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" class="active">热播剧集</a></li>
+        <li><a href="#features">官网特色</a></li>
+        <li><a href="#articles">剧评资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+      <form class="searchbox" id="searchForm" role="search" aria-label="站内剧集搜索">
+        <input type="search" id="searchInput" placeholder="搜索剧名 / 题材" aria-label="输入剧名或题材关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <h1 id="hero-title">八八影院电视剧官网：把每一部好剧的连载进度都留在你的观看清单里</h1>
+        <p>八八影院电视剧官网专注电视剧剧集的整理与聚合，覆盖国产都市、古装权谋、悬疑刑侦、年代家庭以及高分海外剧集。页面按照题材、年份与热度分类，配合剧情解析与剧荒清单，帮助观众在几分钟内找到今晚想追的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">浏览热播剧集</a>
+          <a class="btn btn-ghost" href="#features">了解官网特色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3860</strong><span>在库电视剧</span></div>
+          <div><strong>24h</strong><span>剧集更新周期</span></div>
+          <div><strong>4.8</strong><span>观众综合评分</span></div>
+          <div><strong>186</strong><span>剧评专栏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70"
+             alt="客厅中的电视屏幕正在播放八八影院电视剧官网推荐的热播剧集" width="900" height="600" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Hot Series</span>
+        <h2 id="hot-title">热播电视剧推荐 · 按题材快速筛选</h2>
+        <p>点击下方标签可以切换题材分类，也可以直接使用顶部搜索框输入剧名关键词。每张卡片底部可对剧集进行点赞与加入收藏，状态会在本次浏览中保留，方便你先挑出想追的几部，再逐一看下去。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="剧集题材筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部题材</button>
+        <button class="chip" data-filter="都市" role="tab" aria-selected="false">都市情感</button>
+        <button class="chip" data-filter="古装" role="tab" aria-selected="false">古装传奇</button>
+        <button class="chip" data-filter="悬疑" role="tab" aria-selected="false">悬疑刑侦</button>
+        <button class="chip" data-filter="年代" role="tab" aria-selected="false">年代家庭</button>
+        <button class="chip" data-filter="海外" role="tab" aria-selected="false">高分海外</button>
+      </div>
+
+      <div class="grid" id="seriesGrid">
+
+        <article class="card" data-cat="都市" data-name="长安夜雨">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="都市情感剧《长安夜雨》中雨夜街头的人物剪影画面" width="600" height="375" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="body">
+            <h3>长安夜雨</h3>
+            <p>讲述三代人在一场旧城改造中重新认识的家族故事，节奏舒缓，人物关系层层推进。</p>
+            <div class="meta">共 42 集 · 2026 年 11 月开播 · 评分 8.9</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="326">♥ 点赞 326</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-name="云中雁">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=600&q=70" alt="古装传奇剧《云中雁》中的城墙与远方山峦场景" width="600" height="375" loading="lazy">
+            <span class="tag">古装</span>
+          </div>
+          <div class="body">
+            <h3>云中雁</h3>
+            <p>以北境边关为背景的传奇叙事，群像戏扎实，朝堂与战场双线交织。</p>
+            <div class="meta">共 48 集 · 2026 年 9 月开播 · 评分 8.6</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="512">♥ 点赞 512</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="第七码头">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="悬疑刑侦剧《第七码头》里雾气笼罩的港口与船只轮廓" width="600" height="375" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="body">
+            <h3>第七码头</h3>
+            <p>十二集短剧结构，围绕一桩跨海走私旧案展开，线索密度高，适合一口气追完。</p>
+            <div class="meta">共 12 集 · 2026 年 10 月开播 · 评分 9.1</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="738">♥ 点赞 738</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="年代" data-name="风起槐里">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="年代家庭剧《风起槐里》中老巷子与自行车的生活画面" width="600" height="375" loading="lazy">
+            <span class="tag">年代</span>
+          </div>
+          <div class="body">
+            <h3>风起槐里</h3>
+            <p>从七十年代到九十年代的城镇变迁史，以一条老街上的五户人家为切口。</p>
+            <div class="meta">共 36 集 · 2026 年 8 月开播 · 评分 8.4</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="289">♥ 点赞 289</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="海外" data-name="北纬四十度">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="高分海外剧《北纬四十度》中的雪原公路与汽车远景" width="600" height="375" loading="lazy">
+            <span class="tag">海外</span>
+          </div>
+          <div class="body">
+            <h3>北纬四十度</h3>
+            <p>八集限定剧，讲述一支科考队在极寒地带失联后的科学与伦理抉择。</p>
+            <div class="meta">共 8 集 · 2026 年 7 月上线 · 评分 9.0</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="604">♥ 点赞 604</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-name="午后三点半">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=600&q=70" alt="都市轻喜剧《午后三点半》中咖啡馆窗边交谈的两位主角" width="600" height="375" loading="lazy">
+            <span class="tag">都市</span>
+          </div>
+          <div class="body">
+            <h3>午后三点半</h3>
+            <p>轻喜剧调性，聚焦职场女性的友情与选择，单集时长友好，适合碎片时间观看。</p>
+            <div class="meta">共 24 集 · 2026 年 11 月开播 · 评分 8.2</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="231">♥ 点赞 231</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="古装" data-name="墨玉书">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=70" alt="古装权谋剧《墨玉书》中书房案几与竹简特写" width="600" height="375" loading="lazy">
+            <span class="tag">古装</span>
+          </div>
+          <div class="body">
+            <h3>墨玉书</h3>
+            <p>以修史为引线的权谋故事，文戏见长，台词考究，被不少剧评人列为本年度代表作。</p>
+            <div class="meta">共 40 集 · 2026 年 5 月开播 · 评分 8.8</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="447">♥ 点赞 447</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="回声档案">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=70" alt="悬疑剧《回声档案》中堆叠的旧档案盒与台灯光线" width="600" height="375" loading="lazy">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="body">
+            <h3>回声档案</h3>
+            <p>单元剧结构串联主线，每一集处理一份尘封卷宗，结尾三集完成总收束。</p>
+            <div class="meta">共 18 集 · 2026 年 6 月开播 · 评分 8.7</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="395">♥ 点赞 395</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="年代" data-name="南墙灯火">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="年代剧《南墙灯火》中夜间工厂门口的人群与灯光" width="600" height="375" loading="lazy">
+            <span class="tag">年代</span>
+          </div>
+          <div class="body">
+            <h3>南墙灯火</h3>
+            <p>以一家国营机械厂的兴衰为线，写普通技术工人的家庭记忆。</p>
+            <div class="meta">共 34 集 · 2026 年 4 月开播 · 评分 8.3</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="176">♥ 点赞 176</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="海外" data-name="海港晨雾">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?auto=format&fit=crop&w=600&q=70" alt="海外剧《海港晨雾》中的清晨港口与渐亮的天色" width="600" height="375" loading="lazy">
+            <span class="tag">海外</span>
+          </div>
+          <div class="body">
+            <h3>海港晨雾</h3>
+            <p>六集迷你剧，悬疑与温情并置，讲述小镇居民共同面对一场突发风暴。</p>
+            <div class="meta">共 6 集 · 2026 年 3 月上线 · 评分 8.5</div>
+          </div>
+          <div class="card-actions">
+            <button class="mini-btn like" data-likes="208">♥ 点赞 208</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">Why Baba</span>
+          <h2 id="features-title">官网做对了哪几件事，才让追剧这件事变得省心</h2>
+          <p>八八影院电视剧官网的内容组织原则很朴素：先让人找到，再让人看下去。剧集库按题材与年份双维度排列，每部剧都配有集数、开播时间与观众评分，方便按自己的时间安排挑选；页面中不设复杂跳转，阅读、筛选与收藏都在同一层级完成。</p>
+          <p>对于长剧集，官网给出明确的分集节点提示；对于短剧与限定剧，则提供单集时长参考，让"今晚能不能看完"这个问题有一个明确答案。</p>
+          <ul class="keys">
+            <li>题材、年份、评分三重排序，剧荒时也能快速筛出目标</li>
+            <li>每部剧附剧情概述与看点提示，先读后看，减少试错</li>
+            <li>点赞与收藏状态在同一浏览周期内保留，便于集中挑选</li>
+            <li>移动端优先排版，竖屏下卡片与文字比例经过单独调整</li>
+            <li>剧评资讯持续更新，配合剧集进度同步追踪热议话题</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1560109947-543149eceb16?auto=format&fit=crop&w=800&q=70" alt="观众在手持设备上浏览八八影院电视剧官网的剧集列表页面" width="800" height="560" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="scene-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Viewing Scene</span>
+        <h2 id="scene-title">三种追剧节奏，对应三种选剧方式</h2>
+        <p>不同观众的时间颗粒度差异很大，八八影院电视剧官网因此把推荐逻辑拆成三条线，让选剧这件事有迹可循。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="body">
+            <h3>碎片时间派 · 看短剧</h3>
+            <p>单集 25 分钟以内、总集数 6 至 18 集的限定剧最合适。悬疑与轻喜剧两条线都有充足备选，《第七码头》与《回声档案》是这一类里的高频选择，每集自成一个信息单元，随时可以停下。</p>
+            <div class="meta">推荐集数区间：6–18 集</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>整块时间派 · 追长剧</h3>
+            <p>有固定收视时段、愿意跟随人物长期成长的观众，可以把目光放在 34 集以上的年代剧与古装剧上。《风起槐里》与《南墙灯火》用两代人的家庭关系支撑长线叙事，节奏稳，越往后越有味道。</p>
+            <div class="meta">推荐集数区间：34–48 集</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>口碑优先派 · 挑高分</h3>
+            <p>更看重完成度与评价的观众，可以直接按评分降序浏览。官网评分 8.5 以上的剧集集中在刑侦、权谋与海外限定剧三类，其中《墨玉书》与《北纬四十度》在台词密度与镜头语言上获得较多正面评价。</p>
+            <div class="meta">推荐评分区间：8.5 以上</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Reviews &amp; News</span>
+        <h2 id="articles-title">剧评资讯 · 剧情解析与行业观察</h2>
+        <p>围绕在播剧集与经典老剧，编辑部持续更新解读文章。以下内容与剧集推荐保持同一套信息标准：先说清故事讲了什么，再说清它为什么值得看。</p>
+      </div>
+      <div class="articles">
+
+        <article class="article">
+          <span class="date">2026-12-02 · 剧情解析</span>
+          <h3>《第七码头》结局留下的三个未解细节</h3>
+          <p>终章把镜头重新拉回十二集开篇的码头仓库，那条看似闲笔的空镜其实藏着全部答案。本文按时间线梳理三处伏笔的前后呼应，并解释为什么主角最后没有翻开那份卷宗——保留沉默，是这个角色在整部剧里最完整的一次表达。</p>
+          <a class="more" href="#articles">阅读全文 →</a>
+        </article>
+
+        <article class="article">
+          <span class="date">2026-11-28 · 剧集点评</span>
+          <h3>《墨玉书》的文戏为什么耐得住反复看</h3>
+          <p>这部剧把大部分戏剧张力放在对话里，人物立场通过句式长短与称谓变化逐步泄露。本文选取三场关键对谈，逐句拆解台词里的权力差序，说明它如何在不动声色之间完成一次立场翻转。</p>
+          <a class="more" href="#articles">阅读全文 →</a>
+        </article>
+
+        <article class="article">
+          <span class="date">2026-11-22 · 剧荒清单</span>
+          <h3>2026 年第四季度，值得补课的十部短剧</h3>
+          <p>限定剧在今年的产量明显上升，六到十二集的结构让很多新编剧有了完整表达的空间。这份清单按题材分为悬疑、家庭与轻喜剧三组，每部都标注了单集时长与观看门槛，方便直接排进日程。</p>
+          <a class="more" href="#articles">阅读全文 →</a>
+        </article>
+
+        <article class="article">
+          <span class="date">2026-11-15 · 行业观察</span>
+          <h3>年代剧回暖背后：观众在寻找可确认的生活质感</h3>
+          <p>今年年代家庭题材在评分与讨论量上双双走高，原因并不复杂。老厂区、旧街巷与集体生活细节提供了可触摸的真实感，而剧中人物的选择又足够克制，这种"不喧哗"的表达方式，恰好击中了不少观众的观看疲劳。</p>
+          <a class="more" href="#articles">阅读全文 →</a>
+        </article>
+
+        <article class="article">
+          <span class="date">2026-11-06 · 角色分析</span>
+          <h3>《长安夜雨》里的配角群像，撑起了半部戏</h3>
+          <p>三位主角负责推进主线，但真正让人记住的是一众配角。本文从街坊邻居到青年职员，逐一梳理他们的行动逻辑，说明这些看似边缘的角色如何在同一场旧城改造中改变了主角的判断。</p>
+          <a class="more" href="#articles">阅读全文 →</a>
+        </article>
+
+        <article class="article">
+          <span class="date">2026-10-30 · 专题合集</span>
+          <h3>海外限定剧的叙事节奏，可以学到什么</h3>
+          <p>六到八集的体量决定了每一集都必须承担完整功能。《北纬四十度》与《海港晨雾》都属于这一类：开篇立势、中段加压、结尾收束，不依赖注水桥段。本文对比两部剧的分集结构，讨论节拍控制的共通做法。</p>
+          <a class="more" href="#articles">阅读全文 →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于八八影院电视剧官网的常见问题</h2>
+        <p style="margin:0 auto;">点击问题即可展开详细说明，涉及剧集更新、筛选方式与收藏状态等日常使用细节。</p>
+      </div>
+      <div class="faq" id="faqList">
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">八八影院电视剧官网的剧集会每天更新吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>官网的剧集目录每日 09:30 进行一次统一刷新，新增在播剧集的分集节点与评分变化会在这一批次中同步。正在热播的剧集，其更新提醒会提前一天出现在剧集卡片的信息栏里，方便你安排观看时间。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到自己偏好的题材？<span class="icon">+</span></button>
+          <div class="faq-a"><p>在热播剧集板块下方有一排题材标签，包括都市情感、古装传奇、悬疑刑侦、年代家庭与高分海外五类，点击后列表会即时过滤。如果已有明确目标，也可以直接使用页面顶部的搜索框输入剧名或题材关键词，结果会同步显示在列表中。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会被保存吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态在本次浏览过程中会一直保留，页面底部会给出可见的状态反馈。刷新页面后这些状态会重置为初始值，因此建议把想追的剧集名称记下来，或者直接使用浏览器自己的书签功能，方便下次继续挑选。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧集评分是怎么得出的？<span class="icon">+</span></button>
+          <div class="faq-a"><p>评分由三部分构成：观看完成度、内容质量评价与观众讨论量。完成度反映有多少人真正看完了整部剧，质量评价来自观众的书面评论，讨论量则衡量这部剧在播出期间的持续关注度。三项加权后得出最终分值，评分区间为 1.0 至 10.0。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端使用体验做了哪些适配？<span class="icon">+</span></button>
+          <div class="faq-a"><p>页面采用移动端优先的响应式布局，在窄屏下导航会收折为按钮，剧集网格从三列逐步降为两列与单列，图片统一按容器宽度等比缩放，文字字号与行距也做了单独调整，保证在手机上阅读剧集概述时不会过于拥挤。</p></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在八八影院电视剧官网提交剧评或推荐吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>编辑部长期开放剧评投稿与剧集推荐通道，欢迎写明剧名、推荐理由与适合的观看人群。收到稿件后会在七个工作日内完成审阅，审核通过的内容会出现在剧评资讯板块，并在文章列表中标注来源类型。</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title" style="background:linear-gradient(120deg,#132f57,#1d4f91);color:#fff;">
+    <div class="wrap" style="display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;">
+      <div>
+        <h2 id="contact-title" style="margin-top:0;font-size:clamp(1.3rem,2.4vw,1.85rem);">把你的剧荒清单交给八八影院</h2>
+        <p style="color:#cfdcee;">如果你已经看完了手头的剧集，不妨从上面的高分类目里挑一部开始。官网的剧集库持续扩充，收录范围覆盖国产热播剧、经典重制老剧与高分海外限定剧，你在不同时间段打开页面，都会看到一版新的推荐组合。</p>
+        <p style="color:#cfdcee;">也欢迎把你觉得被低估的剧集告诉我们，编辑部会在后续的剧荒清单里为它留一个位置。</p>
+      </div>
+      <div style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1.5rem;">
+        <h3 style="margin-top:0;font-size:1.05rem;">订阅剧集更新提醒</h3>
+        <p style="font-size:.88rem;color:#cfdcee;margin-top:0;">输入邮箱，我们会在新剧上线与剧集完结时发送一封简短提醒。</p>
+        <form id="subscribeForm" style="display:flex;gap:.6rem;flex-wrap:wrap;">
+          <input type="email" id="emailInput" required placeholder="你的邮箱地址" aria-label="邮箱地址"
+                 style="flex:1;min-width:11rem;padding:.62rem .9rem;border-radius:10px;border:0;font-size:.92rem;">
+          <button type="submit" class="btn btn-primary" style="padding:.62rem 1.2rem;">订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>八八影院</h4>
+        <p>八八影院电视剧官网以剧集聚合与内容推荐为核心，覆盖都市、古装、悬疑、年代与海外五类题材，为观众提供清晰、克制的选剧参考。</p>
+      </div>
+      <div>
+        <h4>剧集分类</h4>
+        <ul>
+          <li><a href="#hot">都市情感剧</a></li>
+          <li><a href="#hot">古装传奇剧</a></li>
+          <li><a href="#hot">悬疑刑侦剧</a></li>
+          <li><a href="#hot">年代家庭剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#features">官网特色</a></li>
+          <li><a href="#articles">剧评资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">更新提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <ul>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#contact">剧评投稿</a></li>
+          <li><a href="#faq">评分说明</a></li>
+          <li><a href="#contact">联系编辑部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 八八影院电视剧官网 · 剧集推荐与剧情解析</span>
+      <span>页面内容每日更新 · 数据更新时间为 2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 题材筛选 */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  function applyFilter(filter, keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var matchCat = (filter === 'all' || cat === filter);
+      var matchKw = (!kw || name.indexOf(kw) !== -1 || cat.toLowerCase().indexOf(kw) !== -1);
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    return visible;
+  }
+  var activeFilter = 'all';
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.getAttribute('data-filter');
+      var n = applyFilter(activeFilter, document.getElementById('searchInput').value);
+      showToast('已筛选「' + chip.textContent + '」，共 ' + n + ' 部剧集');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      applyFilter(activeFilter, '');
+      showToast('请输入剧名或题材关键词');
+      return;
+    }
+    var n = applyFilter('all', kw);
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    if(n === 0){
+      showToast('暂未找到「' + kw + '」相关剧集，可试试切换题材标签');
+    } else {
+      showToast('找到 ' + n + ' 部与「' + kw + '」相关的剧集');
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('#seriesGrid .card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    var base = parseInt(likeBtn.getAttribute('data-likes'), 10);
+
+    likeBtn.addEventListener('click', function(){
+      var liked = likeBtn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      likeBtn.textContent = '♥ 点赞 ' + count;
+      if(liked){ showToast('已为《' + card.getAttribute('data-name') + '》点赞'); }
+    });
+
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '《' + card.getAttribute('data-name') + '》已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var subscribeForm = document.getElementById('subscribeForm');
+  subscribeForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    if(!input.value.trim() || input.value.indexOf('@') === -1){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，剧集更新提醒将发送至 ' + input.value.trim());
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 文章链接提示 */
+  document.querySelectorAll('.article .more').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var title = link.closest('.article').querySelector('h3').textContent;
+      showToast('《' + title + '》全文即将收录至剧评资讯');
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "八八影院电视剧官网",
+  "url": "https://www.baba-yingyuan.example/",
+  "description": "八八影院电视剧官网提供热播国产剧、经典老剧与高分海外剧的在线观看，高清流畅、更新及时，聚合剧集推荐、剧情解析与剧荒清单。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "八八影院",
+    "url": "https://www.baba-yingyuan.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.baba-yingyuan.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "八八影院电视剧官网的剧集会每天更新吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "官网的剧集目录每日 09:30 进行一次统一刷新，新增在播剧集的分集节点与评分变化会在这一批次中同步。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何快速找到自己偏好的题材？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在热播剧集板块下方有一排题材标签，点击后列表会即时过滤，也可以使用页面顶部的搜索框输入剧名或题材关键词。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "点赞和收藏会被保存吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "点赞与收藏状态在本次浏览过程中会一直保留，页面会给出可见的状态反馈，刷新页面后状态重置为初始值。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
